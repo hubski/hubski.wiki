@@ -3,7 +3,7 @@ Hubski is in the process of converting from Arc to Racket. Since Arc can call Ra
 ## How to convert an Arc function to Racket
 
 1. Rewrite the function in Racket.
-  * You must start at the bottom. You can't call Arc from Racket,* so you need to pick a function which only uses library functions and converted Racket functions.
+  * Start at the bottom. You can't call Arc from Racket,* so you need to pick a function which only uses library functions and converted Racket functions.
   * The function's input and output must be compatible with Arc. For example, Arc templates (_deftem_) appear to be Racket hashes (_make-hasheq_). You can check compatibility by calling your Racket function in the Arc REPL, and verifying the output matches the Arc function's. (If the input doesn't match, the function won't work at all when you plug it in, of course.)
 
 2. Add your Racket file to `as.scm` immediately above `(require mzscheme)`. For example,
